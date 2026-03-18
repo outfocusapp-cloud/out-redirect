@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Megnyitás...</title>
+
+  <script>
+    function openApp() {
+      var start = Date.now();
+
+      // próbáljuk megnyitni az appot
+      window.location = "outfocusapp://coupons";
+
+      // fallback store-ra
+      setTimeout(function () {
+        if (Date.now() - start < 2000) {
+          window.location = "http://onelink.to/jecv6e";
+        }
+      }, 1500);
+    }
+  </script>
+</head>
+
+<body onload="openApp()">
+  <p>Megnyitjuk az appot…</p>
+  <p>Ha nem történik semmi, <a href="outfocusapp://coupons">kattints ide</a>.</p>
+</body>
+</html>
